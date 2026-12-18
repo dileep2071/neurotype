@@ -1,0 +1,18 @@
+{
+  "raw": 0,
+  "label": "Lower fatigue pattern",
+  "class": "0",
+  "probabilities": [
+    {
+      "class": "0",
+      "label": "Lower fatigue pattern",
+      "probability": 0.5773865987807034
+    },
+    {
+      "class": "1",
+      "label": "Higher fatigue pattern",
+      "probability": 0.42261340121929664
+    }
+  ],
+  "confidence": 0.5773865987807034
+}

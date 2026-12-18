@@ -1,0 +1,25 @@
+{
+  "dataset": "cognitive_fatigue_synthetic.csv",
+  "rows": 1150,
+  "columns": 14,
+  "synthetic": true,
+  "seed": 7494,
+  "target": "cognitive_fatigue",
+  "target_distribution": {
+    "0": 585,
+    "1": 565
+  },
+  "missing_values_per_feature": {
+    "keystrokes_per_minute": 21,
+    "avg_keystroke_interval_ms": 14,
+    "keystroke_interval_std_ms": 25,
+    "backspace_rate": 14,
+    "pause_duration_sec": 23,
+    "mouse_travel_px": 11,
+    "click_precision_pct": 17,
+    "scroll_reversal_count": 16,
+    "session_duration_min": 11,
+    "error_correction_rate": 15
+  },
+  "notice": "Synthetic educational data. No real people, utility customers, patients, water samples or payment accounts are represented."
+}

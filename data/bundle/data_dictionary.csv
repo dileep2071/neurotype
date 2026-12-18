@@ -1,0 +1,15 @@
+column,role,type,unit,description,synthetic_range
+keystrokes_per_minute,input feature,numeric,keys/min,Number of keystrokes observed per minute.,20 to 180
+avg_keystroke_interval_ms,input feature,numeric,ms,Average time between consecutive keystrokes.,80 to 1800
+keystroke_interval_std_ms,input feature,numeric,ms,Variation in the typing rhythm.,10 to 1200
+backspace_rate,input feature,numeric,%,Corrections as a percentage of keystrokes.,0 to 35
+pause_duration_sec,input feature,numeric,seconds,Average pause between typing bursts.,0.2 to 18
+mouse_travel_px,input feature,numeric,pixels,Pointer movement during the interaction window.,100 to 18000
+click_precision_pct,input feature,numeric,%,Accuracy of pointer targeting.,35 to 100
+scroll_reversal_count,input feature,numeric,count,Direction changes during scrolling.,0 to 40
+session_duration_min,input feature,numeric,minutes,Length of the observed work session.,2 to 180
+error_correction_rate,input feature,numeric,%,Rate of detected and corrected input errors.,0 to 45
+cognitive_fatigue,target label,binary,risk class,Synthetic fatigue-pattern label; not a medical diagnosis.,generated
+record_id,metadata,text,,Synthetic row identifier,generated
+observed_at,metadata,text,,Synthetic hourly timestamp,generated
+zone,metadata,text,,Synthetic zone metadata,generated
